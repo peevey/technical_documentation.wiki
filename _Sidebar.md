@@ -1,2 +1,0 @@
-* Beispiel
-* Beispiel 2
